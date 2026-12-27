@@ -184,7 +184,8 @@ Leave every **0 bit** empty. Example: row 0 = `ldi 8` = `001 0000 1000` has 1s i
 Each column has a pull-up at the top and an inverter at the bottom. When row *k* is selected, its transistors pull their columns low, and the inverters turn those into 1s. The 11 column outputs are combined into the `inst` bus.
 
 <!-- Image: IMEM grid with transistors placed -->
-![IMEM grid](images/imem.png)
+![IMEM grid](images/IMEM1.png)
+![IMEM grid](images/IMEM2.png)
 
 ---
 
