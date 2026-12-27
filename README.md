@@ -4,6 +4,8 @@ A single-cycle 8-bit CPU built in **Logisim-evolution** from NMOS transistors an
 
 The instruction set is a small accumulator architecture inspired by RISC-V and the CS 61C single-cycle datapath, cut down to the minimum that still computes something useful.
 
+Check out some more @ https://docs.google.com/document/d/1qZoyY5hgI8gDbA3fRcDpzvNwQ7KhnGTwYdOB3047MIQ/edit?usp=sharing
+
 <!-- Image: full datapath diagram -->
 ![Datapath](images/datapath.png)
 
